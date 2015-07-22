@@ -1,0 +1,2 @@
+onLineGarden is a repo that help you to create and manage your irrigation system.
+Here a easy explanation of what is explained:
